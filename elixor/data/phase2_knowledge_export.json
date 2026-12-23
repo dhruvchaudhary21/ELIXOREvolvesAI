@@ -1,0 +1,194 @@
+{
+    "version": 1,
+    "facts": [
+        {
+            "id": "394e41bb-11e8-4e03-9a88-c61d0540c075",
+            "content": "Python is a high-level, general-purpose programming language.",
+            "evidence": [
+                "Python official documentation",
+                "Phase 2 demonstration update"
+            ],
+            "confidence": 0.99,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.184229+00:00",
+            "updated_at": "2026-12-23T13:35:15.677556+00:00"
+        },
+        {
+            "id": "1f4b860a-26be-4ed8-919b-b5174c4f5905",
+            "content": "Python supports object-oriented programming.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.253871+00:00",
+            "updated_at": "2026-12-23T13:35:14.253871+00:00"
+        },
+        {
+            "id": "6348d6fd-9539-4d76-9ddf-e76af040196a",
+            "content": "Python supports functional programming.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.321182+00:00",
+            "updated_at": "2026-12-23T13:35:14.321182+00:00"
+        },
+        {
+            "id": "41ccb14a-7616-499e-9709-7122c9865fce",
+            "content": "Machine learning is a branch of artificial intelligence.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.475017+00:00",
+            "updated_at": "2026-12-23T13:35:14.475017+00:00"
+        },
+        {
+            "id": "da4d58ce-e68c-476b-b64f-9581d7b74dc7",
+            "content": "Deep learning is a subset of machine learning.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.534314+00:00",
+            "updated_at": "2026-12-23T13:35:14.534314+00:00"
+        },
+        {
+            "id": "13d293b9-2586-4b43-9d65-35eb639328e8",
+            "content": "Neural networks are used in deep learning.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.609807+00:00",
+            "updated_at": "2026-12-23T13:35:14.609807+00:00"
+        },
+        {
+            "id": "64b59a80-8760-41c3-9175-568e45fcd535",
+            "content": "Knowledge graphs represent entities and relationships.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.670237+00:00",
+            "updated_at": "2026-12-23T13:35:14.670237+00:00"
+        },
+        {
+            "id": "cca7245a-feb2-43b3-9baf-2680504dd952",
+            "content": "SQLite provides relational database storage.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.766518+00:00",
+            "updated_at": "2026-12-23T13:35:14.766518+00:00"
+        },
+        {
+            "id": "90201361-ee4c-4c95-b022-ad98e3a885d0",
+            "content": "NetworkX is a Python graph library.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.850714+00:00",
+            "updated_at": "2026-12-23T13:35:14.850714+00:00"
+        },
+        {
+            "id": "5854d37f-2ac8-4f5a-9d9b-482e7a4d100f",
+            "content": "Verification helps detect incorrect information.",
+            "evidence": [
+                "ELIXOREvolvesAI Phase 2 example dataset"
+            ],
+            "confidence": 0.95,
+            "metadata": {
+                "source": "phase2_demo"
+            },
+            "created_at": "2026-12-23T13:35:14.931530+00:00",
+            "updated_at": "2026-12-23T13:35:14.931530+00:00"
+        }
+    ],
+    "relationships": [
+        {
+            "source_id": "394e41bb-11e8-4e03-9a88-c61d0540c075",
+            "target_id": "1f4b860a-26be-4ed8-919b-b5174c4f5905",
+            "relation": "supports",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.007829+00:00"
+        },
+        {
+            "source_id": "394e41bb-11e8-4e03-9a88-c61d0540c075",
+            "target_id": "6348d6fd-9539-4d76-9ddf-e76af040196a",
+            "relation": "supports",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.173751+00:00"
+        },
+        {
+            "source_id": "41ccb14a-7616-499e-9709-7122c9865fce",
+            "target_id": "da4d58ce-e68c-476b-b64f-9581d7b74dc7",
+            "relation": "contains",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.241290+00:00"
+        },
+        {
+            "source_id": "da4d58ce-e68c-476b-b64f-9581d7b74dc7",
+            "target_id": "13d293b9-2586-4b43-9d65-35eb639328e8",
+            "relation": "uses",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.300318+00:00"
+        },
+        {
+            "source_id": "64b59a80-8760-41c3-9175-568e45fcd535",
+            "target_id": "cca7245a-feb2-43b3-9baf-2680504dd952",
+            "relation": "can_be_stored_in",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.374862+00:00"
+        },
+        {
+            "source_id": "64b59a80-8760-41c3-9175-568e45fcd535",
+            "target_id": "90201361-ee4c-4c95-b022-ad98e3a885d0",
+            "relation": "can_be_visualized_with",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.435449+00:00"
+        },
+        {
+            "source_id": "64b59a80-8760-41c3-9175-568e45fcd535",
+            "target_id": "5854d37f-2ac8-4f5a-9d9b-482e7a4d100f",
+            "relation": "can_be_verified_with",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.530940+00:00"
+        },
+        {
+            "source_id": "41ccb14a-7616-499e-9709-7122c9865fce",
+            "target_id": "64b59a80-8760-41c3-9175-568e45fcd535",
+            "relation": "can_be_represented_as",
+            "metadata": {},
+            "created_at": "2026-12-23T13:35:15.608837+00:00"
+        }
+    ]
+}
