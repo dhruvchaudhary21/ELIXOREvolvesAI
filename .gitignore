@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Environment variables
+.env
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Backup files
+backup/
+
+# IDE
+.vscode/
+.idea/
