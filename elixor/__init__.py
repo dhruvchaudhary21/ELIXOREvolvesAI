@@ -13,6 +13,8 @@ from .logger import ExecutionLogger
 from .knowledge_graph import KnowledgeGraph, DuplicateFactError
 from elixor.knowledge_graph import KnowledgeGraph
 from elixor import KnowledgeGraph
+from .experience_learning import ExperienceLearningEngine
+from elixor import ExperienceLearningEngine
 
 
 __all__ = [
